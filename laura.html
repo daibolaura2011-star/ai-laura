@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>My Music Website</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      background: #111;
+      color: white;
+    }
+
+    /* Navbar */
+    .navbar {
+      background-color: #000;
+      overflow: hidden;
+      padding: 0 20px;
+      position: sticky;line-gap-override: ;
+      top: 0;
+    }
+    .navbar a {
+      float: left;
+      display: block;
+      color: blue;
+      text-align: center;
+      padding: 14px 20px;
+      text-decoration: none;
+    }
+    .navbar a:hover {
+      background-color: #444;
+    }
+    .navbar .logo {logo.png/image.png
+      font-weight: bold;
+      font-size: 18px;
+    }
+    .navbar-right {
+      float: right;
+    }
+
+    /* Hero section */
+    .hero {
+      text-align: center;
+      padding: 60px 20px;
+    }
+    .hero img {
+      width: 250px;
+      border-radius: 16px;
+      margin-bottom: 20px;
+    }
+
+    /* Audio Player */
+    .player {
+      text-align: center;
+      margin-top: 20px;
+    }
+    audio {
+      width: 300px;
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Navbar -->
+  <div class="navbar">
+    <a href="#" class="logo">
+    </a>
+     <img src="image/logo.jpg" alt="My Logo" style="height:40px;">
+    <div class="navbar-right">
+      <a href="#home">Home</a>
+      <a href="#music">Music</a>
+      <a href="#about">About</a>
+      <a href="#contact">Contact</a>
+    </div>
+  </div>
+
+  <!-- Hero Section -->
+  <section id="home" class="hero">
+    <img src="album cover.jpg" alt="Album Cover">
+    <h1>FOREVER SIDE BY SIDE</h1>
+    <p>Available on the 22nd of September, 2025</p>
+  </section>
+
+  <!-- Music Section -->
+  <section id="music" class="player">
+    <h2>Listen</h2>
+    <!-- Replace track.mp3 with your own song file -->
+    <audio controls>
+      <source src="logo.png/David-G-Yahweh.mp3" type="audio/mpeg">
+      Your browser does not support the audio element.
+    </audio>
+  </section>
+
+  <!-- About Section -->
+  <section id="about" style="padding:40px; text-align:center;">
+    <h2>About the artist</h2>
+    <p>"I’m Laura, and music has always been my way of telling stories straight from the heart. My new song, Forever Side by Side, is about love, loyalty, and the people who stand with us no matter what. It’s more than just a track — it’s a promise, a feeling, and a moment I want to share with you. This song represents who I am as an artist: honest, emotional, and always searching for the melodies that connect us all."
+      
+  <!-- Contact Section -->
+  <section id="contact" style="padding:40px; text-align:center;">
+    <h2>Contact</h2>09078986283
+    <p>Email me: <a href="mail to:daibolaura@gmail.com">daibolaura@gmail.com</a></p>
+  </section>
+
+</body>
+</html><footer>
+  <p>&copy; 2025 <a href="https://yourwebsite.com">My Website</a>. All rights reserved.</p>
+</footer>
+<div id="chatbox">
+  <div id="messages"></div>
+  <input id="input" type="text" placeholder="Type a message..." />
+  <button onclick="sendMessage()">Send</button>
+</div>
+
+<script>
+  async function sendMessage() {
+    const input = document.getElementById("input");
+    const messages = document.getElementById("messages");
+    
+    let userMsg = input.value;
+    messages.innerHTML += `<div>User: ${userMsg}</div>`;
+
+    const res = await fetch("/chat", {
+      method: "POST",
+      headers: { "Content-Type": "application/json" },
+      body: JSON.stringify({ message: userMsg })
+    });
+    const data = await res.json();
+
+    messages.innerHTML += `<div>Bot: ${data.reply}</div>`;
+    input.value = "";
+  }
+</script><div id="chatbox">
+  <div id="messages"></div>
+  <input id="input" type="text" placeholder="Type a message..." />
+  <button onclick="sendMessage()">Send</button>
+</div>
+
+<script>
+  async function sendMessage() {
+    const input = document.getElementById("input");
+    const messages = document.getElementById("messages");
+    
+    let userMsg = input.value;
+    messages.innerHTML += `<div>User: ${userMsg}</div>`;
+
+    const res = await fetch("/chat", {
+      method: "POST",
+      headers: { "Content-Type": "application/json" },
+      body: JSON.stringify({ message: userMsg })
+    });
+    const data = await res.json();
+
+    messages.innerHTML += `<div>Bot: ${data.reply}</div>`;
+    input.value = "";
+  }
+</script><script src="https://example.com/chatbot.js" async></script>
+
+

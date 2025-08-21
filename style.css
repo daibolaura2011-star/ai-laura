@@ -1,0 +1,52 @@
+body {background-image: url("image/logo.jpg/"); /* C:/Users/Laura/Documents/logo.png */
+  background-size: cover; /* makes it fill the screen */
+  background-position: center; /* centers the image */
+  background-attachment: fixed; /* stays still when scrolling */
+  margin: 0;
+  padding: 0;
+      font-family: Arial, sans-serif;
+      margin: 0;
+      padding: 0;
+      line-height: 1.6;
+    }
+
+    header {
+      background: #333;
+      color: #fff;
+      padding: 20px;
+      text-align: center;
+    }
+
+    nav a {
+      color: #fff;
+      margin: 0 10px;
+      text-decoration: none;
+    }
+
+    .about {
+      padding: 20px;
+      background: #f4f4f4;
+    }
+
+    .gallery {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      padding: 20px;
+    }
+
+    .gallery img {
+      width: 200px;
+      margin: 10px;
+      border-radius: 8px;
+    }
+
+    footer {copy 
+      background: #333;
+      color: #fff;
+      text-align: center;
+      padding: 10px;
+      position: fixed;
+      bottom: 0;
+      width: 100%;
+    }
